@@ -1,0 +1,22 @@
+Build task summary (written in my own words for this build)
+
+Write a stdlib-only Python program, main.py, that writes exactly one short
+written pitch for a 1 kg high-protein pizza to /output/entry.txt (honouring
+the MAKEFUN_OUTPUT_DIR environment variable when it is set).
+
+The pitch itself must be invented fresh in this session: it should argue in
+plain words why an ordinary cook should bake this pizza tonight, keep the
+1 kg high-protein pizza as its subject throughout, name the ingredients and
+amounts that carry a whole kilo of pizza to a believable high protein total
+(around 130 g), make the crust, sauce, cheese and toppings sound worth
+craving rather than like a diet compromise, and stay practical — a home
+oven, shop-bought ingredients, steps a first-timer could follow.
+
+The output file must be UTF-8 text of 1 to 600 characters, not only
+whitespace. Run the program twice locally and confirm the two outputs are
+byte-identical and within the character limit.
+
+Then publish the work in a new public GitHub repository under ahmed1813544
+named after the bounty slug, with the three live make.fun badge SVGs in the
+README, the repo About homepage set to the bounty URL, the makefun topic,
+and an MIT LICENSE. Do not bundle or submit — the parent run handles that.
